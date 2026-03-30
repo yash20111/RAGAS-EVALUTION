@@ -1,0 +1,12 @@
+{
+  "evaluated_at": "2026-03-26T12:42:54.372132",
+  "num_questions": 20,
+  "scores": {
+    "faithfulness": 1.0,
+    "answer_relevancy": 0.7084631818393832,
+    "context_precision": 0.7999999999244445,
+    "context_recall": 0.6842105263157895
+  },
+  "average": 0.7981684270199043,
+  "grade": "✅ Good — Minor improvements possible"
+}
